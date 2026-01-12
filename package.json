@@ -1,5 +1,5 @@
 {
-  "name": "@pinkpixel/web-scout-mcp",
+  "name": "@iflow-mcp/pinkpixel-dev_web-scout-mcp",
   "version": "1.5.5",
   "description": "MCP server for web search and content extraction with multiple URL support and memory optimizations",
   "main": "dist/index.js",
